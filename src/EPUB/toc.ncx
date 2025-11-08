@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+  <head>
+    <meta content="20251108095013" name="dtb:uid"/>
+    <meta content="0" name="dtb:depth"/>
+    <meta content="0" name="dtb:totalPageCount"/>
+    <meta content="0" name="dtb:maxPageNumber"/>
+  </head>
+  <docTitle>
+    <text>पुतली</text>
+  </docTitle>
+  <navMap>
+    <navPoint id="chapter_0">
+      <navLabel>
+        <text>आवरण पृष्ठ</text>
+      </navLabel>
+      <content src="text/coverpage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_1">
+      <navLabel>
+        <text>शीर्षक पृष्ठ</text>
+      </navLabel>
+      <content src="text/titlepage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_2">
+      <navLabel>
+        <text>प्रतिलिपि अधिकार पृष्ठ</text>
+      </navLabel>
+      <content src="text/copyrightpage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_3">
+      <navLabel>
+        <text>विषयसूची</text>
+      </navLabel>
+      <content src="text/tocpage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_4">
+      <navLabel>
+        <text>पुतली</text>
+      </navLabel>
+      <content src="text/putali.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_5">
+      <navLabel>
+        <text>इन्द्रधनु</text>
+      </navLabel>
+      <content src="text/indradhanu.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_6">
+      <navLabel>
+        <text>ढुङ्गा-बुहारी</text>
+      </navLabel>
+      <content src="text/dhunga-buhari.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_7">
+      <navLabel>
+        <text>छ बहिनी</text>
+      </navLabel>
+      <content src="text/cha-bahini.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_8">
+      <navLabel>
+        <text>साँचो</text>
+      </navLabel>
+      <content src="text/saacho.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_9">
+      <navLabel>
+        <text>पानी</text>
+      </navLabel>
+      <content src="text/paani.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_10">
+      <navLabel>
+        <text>आमा</text>
+      </navLabel>
+      <content src="text/aama.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_11">
+      <navLabel>
+        <text>सपनाहरू</text>
+      </navLabel>
+      <content src="text/sapanaharu.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_12">
+      <navLabel>
+        <text>वसन्त-वेला</text>
+      </navLabel>
+      <content src="text/basanta-bela.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_13">
+      <navLabel>
+        <text>सम्झना</text>
+      </navLabel>
+      <content src="text/samjhana.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_14">
+      <navLabel>
+        <text>भँगेरी</text>
+      </navLabel>
+      <content src="text/bhageri.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_15">
+      <navLabel>
+        <text>के हो नेपाल भन्ने ?</text>
+      </navLabel>
+      <content src="text/ke-ho-nepal-bhanne.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_16">
+      <navLabel>
+        <text>सुनेको कथा</text>
+      </navLabel>
+      <content src="text/suneko-katha.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_17">
+      <navLabel>
+        <text>भित्ताको मुख</text>
+      </navLabel>
+      <content src="text/bhittako-mukh.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_18">
+      <navLabel>
+        <text>जुहारी</text>
+      </navLabel>
+      <content src="text/juhari.xhtml"/>
+    </navPoint>
+  </navMap>
+</ncx>
